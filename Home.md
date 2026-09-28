@@ -1,4 +1,4 @@
-# _Passer_ sp. Genomics | Pipeline
+# The birth of the Brazilian Society for Evolutionary Biology — making amends with History at long last
 
 > Please, contact **George Pacheco** ([george.pacheco@ibv.uio.no](mailto:george.pacheco@ibv.uio.no)) should any questions arise.
 ***
